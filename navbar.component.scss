@@ -1,0 +1,15 @@
+.navbar {
+  position: sticky; top: 0; z-index: 5;
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(6px);
+  background: rgba(0,0,0,0.25);
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; padding: .75rem 0; }
+.brand { text-decoration: none; color: var(--text); font-weight: 800; letter-spacing: .3px; }
+.nav-links { display: flex; gap: 1rem; }
+.nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+.nav-links a:hover { color: var(--text); }
+.btn {
+  border: 1px solid var(--border); color: var(--text); background: transparent;
+  padding: .45rem .8rem; border-radius: 10px; cursor: pointer;
+}

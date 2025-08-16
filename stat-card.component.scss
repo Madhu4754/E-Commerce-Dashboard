@@ -1,0 +1,9 @@
+.stat-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1rem;
+}
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; }
+.value { font-weight: 800; font-size: 1.4rem; }
+.subtitle { color: var(--muted); margin: .2rem 0 0; }
